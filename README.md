@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/AbhayPatil2004/LeetCode/tree/master/0079-word-search) |
+| [0207-course-schedule](https://github.com/AbhayPatil2004/LeetCode/tree/master/0207-course-schedule) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/AbhayPatil2004/LeetCode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/AbhayPatil2004/LeetCode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Stack
@@ -340,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/AbhayPatil2004/LeetCode/tree/master/0207-course-schedule) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/AbhayPatil2004/LeetCode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
 |  |
@@ -349,4 +351,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AbhayPatil2004/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Graph Theory
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/AbhayPatil2004/LeetCode/tree/master/0207-course-schedule) |
+## Topological Sort
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/AbhayPatil2004/LeetCode/tree/master/0207-course-schedule) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/AbhayPatil2004/LeetCode/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
