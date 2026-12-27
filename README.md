@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AbhayPatil2004/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3597-partition-string](https://github.com/AbhayPatil2004/LeetCode/tree/master/3597-partition-string) |
 | [3612-process-string-with-special-operations-i](https://github.com/AbhayPatil2004/LeetCode/tree/master/3612-process-string-with-special-operations-i) |
+| [3894-traffic-signal-color](https://github.com/AbhayPatil2004/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3597-partition-string](https://github.com/AbhayPatil2004/LeetCode/tree/master/3597-partition-string) |
 | [3612-process-string-with-special-operations-i](https://github.com/AbhayPatil2004/LeetCode/tree/master/3612-process-string-with-special-operations-i) |
 | [3842-toggle-light-bulbs](https://github.com/AbhayPatil2004/LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/AbhayPatil2004/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -244,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3658-gcd-of-odd-and-even-sums](https://github.com/AbhayPatil2004/LeetCode/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/AbhayPatil2004/LeetCode/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3783-mirror-distance-of-an-integer](https://github.com/AbhayPatil2004/LeetCode/tree/master/3783-mirror-distance-of-an-integer) |
+| [3894-traffic-signal-color](https://github.com/AbhayPatil2004/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
