@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/AbhayPatil2004/LeetCode/tree/master/0079-word-search) |
 | [0207-course-schedule](https://github.com/AbhayPatil2004/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/AbhayPatil2004/LeetCode/tree/master/0210-course-schedule-ii) |
+| [0938-range-sum-of-bst](https://github.com/AbhayPatil2004/LeetCode/tree/master/0938-range-sum-of-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/AbhayPatil2004/LeetCode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/AbhayPatil2004/LeetCode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Stack
@@ -325,10 +326,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0938-range-sum-of-bst](https://github.com/AbhayPatil2004/LeetCode/tree/master/0938-range-sum-of-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/AbhayPatil2004/LeetCode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0938-range-sum-of-bst](https://github.com/AbhayPatil2004/LeetCode/tree/master/0938-range-sum-of-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/AbhayPatil2004/LeetCode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -390,4 +393,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1833-maximum-ice-cream-bars](https://github.com/AbhayPatil2004/LeetCode/tree/master/1833-maximum-ice-cream-bars) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0938-range-sum-of-bst](https://github.com/AbhayPatil2004/LeetCode/tree/master/0938-range-sum-of-bst) |
 <!---LeetCode Topics End-->
